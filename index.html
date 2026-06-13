@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>James 소개 페이지</title>
+
+  <style>
+    /* 전체 페이지 설정 */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, "Noto Sans KR", sans-serif;
+      color: #263238;
+      background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+      line-height: 1.7;
+    }
+
+    /* 위쪽 제목 영역 */
+    header {
+      padding: 70px 20px 90px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, #263238, #455a64);
+    }
+
+    header h1 {
+      margin-bottom: 12px;
+      font-size: 52px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 19px;
+      color: #eceff1;
+    }
+
+    /* 프로필 카드 */
+    main {
+      width: min(920px, 90%);
+      margin: -48px auto 60px;
+    }
+
+    .profile-card {
+      overflow: hidden;
+      background-color: white;
+      border-radius: 22px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.16);
+    }
+
+    .profile-top {
+      padding: 42px 28px;
+      text-align: center;
+      background-color: #fafafa;
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    .profile-image {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 18px;
+      font-size: 68px;
+      background-color: #e8eaf6;
+      border: 5px solid white;
+      border-radius: 50%;
+      box-shadow: 0 7px 16px rgba(0, 0, 0, 0.12);
+    }
+
+    .profile-top h2 {
+      margin-bottom: 6px;
+      font-size: 32px;
+    }
+
+    .profile-top p {
+      color: #607d8b;
+    }
+
+    /* 본문 */
+    .content {
+      padding: 34px;
+    }
+
+    .section-title {
+      margin-bottom: 16px;
+      font-size: 25px;
+      color: #37474f;
+    }
+
+    .intro {
+      margin-bottom: 34px;
+      padding: 20px;
+      color: #37474f;
+      background-color: #f5f7fa;
+      border-left: 5px solid #546e7a;
+      border-radius: 10px;
+    }
+
+    /* 취미 카드 */
+    .hobby-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    .hobby-card {
+      padding: 22px;
+      background-color: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 14px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .hobby-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 10px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .hobby-icon {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 44px;
+    }
+
+    .hobby-card h3 {
+      margin-bottom: 7px;
+      color: #37474f;
+    }
+
+    .hobby-card p {
+      color: #607d8b;
+      font-size: 15px;
+    }
+
+    /* 이메일 영역 */
+    .contact-box {
+      padding: 22px;
+      text-align: center;
+      background-color: #eceff1;
+      border-radius: 14px;
+    }
+
+    .contact-box p {
+      margin-bottom: 10px;
+    }
+
+    .email-button {
+      display: inline-block;
+      padding: 11px 18px;
+      color: white;
+      text-decoration: none;
+      background-color: #455a64;
+      border-radius: 24px;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .email-button:hover {
+      background-color: #263238;
+      transform: scale(1.04);
+    }
+
+    /* 아래쪽 영역 */
+    footer {
+      padding: 20px;
+      color: #607d8b;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    /* 스마트폰 화면 대응 */
+    @media (max-width: 650px) {
+      header h1 {
+        font-size: 40px;
+      }
+
+      .hobby-container {
+        grid-template-columns: 1fr;
+      }
+
+      .content {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Hello, I'm James!</h1>
+    <p>James를 소개하는 개인 웹페이지입니다.</p>
+  </header>
+
+  <main>
+    <section class="profile-card">
+      <div class="profile-top">
+        <div class="profile-image">👋</div>
+        <h2>James</h2>
+        <p>종이 접기와 워해머를 좋아합니다.</p>
+      </div>
+
+      <div class="content">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="intro">
+          <p>
+            안녕하세요! 저는 James입니다.
+            무언가를 직접 만들고 완성하는 활동을 좋아합니다.
+            특히 한 장의 종이로 다양한 형태를 만드는 종이 접기와
+            독특한 세계관을 가진 워해머에 관심이 있습니다.
+          </p>
+        </div>
+
+        <h2 class="section-title">My Hobbies</h2>
+
+        <div class="hobby-container">
+          <article class="hobby-card">
+            <span class="hobby-icon">🦢</span>
+            <h3>종이 접기</h3>
+            <p>
+              평범한 종이를 접어서 동물, 장식품, 다양한 모형을 만드는 것을 좋아합니다.
+              작은 부분을 정교하게 완성하는 과정이 재미있습니다.
+            </p>
+          </article>
+
+          <article class="hobby-card">
+            <span class="hobby-icon">⚔️</span>
+            <h3>워해머</h3>
+            <p>
+              워해머의 깊이 있는 세계관과 다양한 캐릭터에 관심이 있습니다.
+              설정을 살펴보고 새로운 이야기를 알아가는 것을 좋아합니다.
+            </p>
+          </article>
+        </div>
+
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-box">
+          <p>이메일을 보내려면 아래 버튼을 눌러 주세요.</p>
+
+          <a class="email-button" href="mailto:ijisang590@gmail.com">
+            📧 ijisang590@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 James. All rights reserved.
+  </footer>
+</body>
+</html>
